@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BurgerHub 🍔</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-yellow-50 via-orange-100 to-yellow-200 text-yellow-900 font-sans overflow-x-hidden">
+
+ 
+  <nav class="bg-white/80 backdrop-blur-md shadow-lg fixed w-full top-0 left-0 z-10 border-b border-yellow-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        
+       
+        <div class="flex items-center space-x-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="burger" class="w-9 h-9 animate-bounce">
+          <h1 class="text-2xl font-extrabold text-yellow-800 tracking-tight">
+            Burger<span class="text-red-600">Hub</span>
+          </h1>
+        </div>
+
+       
+        <input type="checkbox" id="menu-toggle" class="peer hidden">
+        <label for="menu-toggle" class="md:hidden cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-yellow-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </label>
+
+       
+        <div class="hidden md:flex space-x-8 font-semibold">
+          <a href="#" class="text-yellow-800 hover:text-red-600 transition duration-300">Home</a>
+          <a href="#" class="text-yellow-800 hover:text-red-600 transition duration-300">Menu</a>
+          <a href="#" class="text-yellow-800 hover:text-red-600 transition duration-300">Offers</a>
+          <a href="#" class="text-yellow-800 hover:text-red-600 transition duration-300">Contact</a>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="peer-checked:block hidden md:hidden bg-yellow-50 pb-4 px-6 space-y-2 border-t border-yellow-200" id="nav_bar">
+      <a href="#" class="block text-yellow-800 hover:text-red-600 font-semibold">Home</a>
+      <a href="#" class="block text-yellow-800 hover:text-red-600 font-semibold">Menu</a>
+      <a href="#" class="block text-yellow-800 hover:text-red-600 font-semibold">Offers</a>
+      <a href="#" class="block text-yellow-800 hover:text-red-600 font-semibold">Contact</a>
+    </div>
+  </nav>
+
+  
+  <section class="relative pt-28 lg:pt-36 flex flex-col lg:flex-row items-center justify-between max-w-7xl mx-auto px-6 lg:px-12">
+    
+    
+    <div class="max-w-lg text-center lg:text-left space-y-6">
+      <h2 class="text-5xl md:text-6xl font-extrabold text-yellow-900 leading-tight">
+        Bite Into <span class="text-red-600">Happiness</span> 🍔
+      </h2>
+      <p class="text-lg md:text-xl text-yellow-800/80">
+        Welcome to <strong>BurgerHub</strong> — where every burger is a masterpiece, grilled to perfection and served with love.
+      </p>
+      <div class="flex justify-center lg:justify-start space-x-4 pt-4">
+        <a href="#" class="bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-full shadow-lg transition duration-300 transform hover:scale-105 hover:shadow-2xl">
+          Order Now
+        </a>
+        <a href="#" class="border-2 border-yellow-700 text-yellow-800 font-semibold px-6 py-3 rounded-full hover:bg-yellow-700 hover:text-white transition duration-300">
+          View Menu
+        </a>
+      </div>
+    </div>
+
+    
+    <div class="mt-12 lg:mt-0 relative flex justify-center">
+      <div class="absolute -z-10 w-[250px] h-[250px] bg-gradient-to-r from-red-500 to-yellow-400 rounded-full blur-3xl opacity-40 animate-pulse"></div>
+      <img src="burger.png" 
+           alt="Burger" 
+           class="w-[400px] md:w-[550px] lg:w-[700px]  hover:scale-110 transition duration-500 drop-shadow-[0_15px_30px_rgba(255,115,0,0.4)]">
+    </div>
+  </section>
+
+ 
+  <footer class="mt-20 bg-yellow-800 text-yellow-50 py-8 text-center shadow-inner">
+    <p class="text-base font-medium tracking-wide">&copy; 2025 <span class="text-red-400 font-bold">BurgerHub</span>. Made with ❤️ for burger lovers.</p>
+  </footer>
+<script>
+  const nav_bar = document.getElementById('nav_bar')
+  nav_bar.addEventListener('click', )
+</script>
+</body>
+</html>
